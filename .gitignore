@@ -1,0 +1,27 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Next.js
+.next/
+frontend/.next/
+
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Keep example env files
+!.env.example
+!frontend/.env.example
+
+# Build output
+dist/
+build/
